@@ -10,10 +10,13 @@
 
 [LinkedIn](https://www.linkedin.com/in/prayeo) · [포트폴리오](https://ethznn.github.io)
 
-## 해온 일
+## 만들고 있는 것
 
-**콘텐츠 제작 제품 백엔드**  
-PDF 원본을 문항 데이터로 만들고 편집 결과를 다시 PDF로 생성하는 백엔드를 구축해 출시하고, 이후 약 3년간 메인 백엔드로 기능 확장과 배포·운영을 맡았습니다. 자료가 쌓이며 느려진 대용량 테이블 조회는 검색 값을 정규 컬럼으로 분리하고 covering index를 적용해 16.2초에서 79ms로 줄였습니다.
+- **[Plico](https://plico.kr/)** — 친구들과 가능한 날짜를 모아 약속을 확정하고 캘린더에 저장하는 iPhone 앱. [App Store](https://apps.apple.com/app/id6766375791)
+- **[Sideby](https://github.com/ethznn/sideby)** — 여러 디스플레이의 macOS 작업 공간을 하나의 Context로 묶어 함께 전환하는 앱
 
-**공통 배포 플랫폼 전환**  
-서비스별로 중복되던 staging·production Elastic Beanstalk 인프라를 정리하기 위해, staging용과 production용 ECS 클러스터를 각각 구축했습니다. 환경 간 격리는 유지하면서 Terraform으로 공통 기반을 만들고 대표 서비스와 Worker를 직접 이전했습니다.
+## 사례
+
+- [대용량 PostgreSQL 조회 성능 최적화](https://ethznn.github.io/stories/postgresql-query-optimization/) — TOAST 접근 비용을 의심하고 Index Only Scan으로 16.2초를 79ms로
+- [분산된 배포 환경을 공통 플랫폼으로 전환](https://ethznn.github.io/stories/ecs-terraform-migration/) — 격리는 유지하면서 반복되는 실행 자원만 걷어내기
+- [무음 실패한 월정산을 다음 운영 주기까지 닫은 장애 대응](https://ethznn.github.io/stories/settlement-incident-closure/) — 복구로 끝내지 않고 재발 방지까지
