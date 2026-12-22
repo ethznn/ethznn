@@ -10,11 +10,6 @@
 
 [LinkedIn](https://www.linkedin.com/in/prayeo) · [포트폴리오](https://ethznn.github.io)
 
-## 만들고 있는 것
-
-- **[Plico](https://plico.kr/)** — 할 일에 시간을 정하고 잠금 화면에서 남은 시간을 확인하는 iPhone·Mac·Apple Watch용 플래너 앱. [App Store](https://apps.apple.com/app/id6766375791)
-- **[Sideby](https://github.com/ethznn/sideby)** — 여러 디스플레이의 macOS 작업 공간을 하나의 Context로 묶어 함께 전환하는 앱
-
 ## 사례
 
 - [대용량 PostgreSQL 조회 성능 최적화](https://ethznn.github.io/stories/postgresql-query-optimization/) — TOAST 접근 비용을 의심하고 Index Only Scan으로 16.2초를 79ms로
