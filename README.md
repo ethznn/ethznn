@@ -12,7 +12,7 @@
 
 ## 만들고 있는 것
 
-- **[Plico](https://plico.kr/)** — 친구들과 가능한 날짜를 모아 약속을 확정하고 캘린더에 저장하는 iPhone 앱. [App Store](https://apps.apple.com/app/id6766375791)
+- **[Plico](https://plico.kr/)** — 할 일에 시간을 정하고 잠금 화면에서 남은 시간을 확인하는 iPhone·Mac·Apple Watch용 플래너 앱. [App Store](https://apps.apple.com/app/id6766375791)
 - **[Sideby](https://github.com/ethznn/sideby)** — 여러 디스플레이의 macOS 작업 공간을 하나의 Context로 묶어 함께 전환하는 앱
 
 ## 사례
