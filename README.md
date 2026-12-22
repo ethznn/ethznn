@@ -14,4 +14,4 @@
 
 - [대용량 PostgreSQL 조회 성능 최적화](https://ethznn.github.io/stories/postgresql-query-optimization/) — TOAST 접근 비용을 의심하고 Index Only Scan으로 16.2초를 79ms로
 - [분산된 배포 환경을 공통 플랫폼으로 전환](https://ethznn.github.io/stories/ecs-terraform-migration/) — 격리는 유지하면서 반복되는 실행 자원만 걷어내기
-- [무음 실패한 월정산을 다음 운영 주기까지 닫은 장애 대응](https://ethznn.github.io/stories/settlement-incident-closure/) — 복구로 끝내지 않고 재발 방지까지
+- [월정산 배치를 안정화하고 다음 마감까지 확인한 과정](https://ethznn.github.io/stories/settlement-incident-closure/) — 부분 저장과 알림으로 안정화하고 다음 달 마감까지 확인
